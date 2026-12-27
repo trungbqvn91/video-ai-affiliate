@@ -9,12 +9,10 @@ Bộ công cụ làm video POV bằng AI (Google Flow/Veo) cho sản phẩm TikT
 - Bản này **chưa được cài thử trên máy thứ hai**. Lần đầu nên chạy từng bước và xem kết quả.
 - Nên dùng cùng Claude Code: mở thư mục này, Claude đọc `CLAUDE.md` và giúp cài, chạy, sửa.
 
-## Bắt buộc clone vào D:\CLAUDE
-Mã đang ghi cứng đường dẫn `D:\CLAUDE\...`:
+## Bắt buộc đặt vào D:\CLAUDE
+Mã đang ghi cứng đường dẫn `D:\CLAUDE\...`. Giải nén file zip (hoặc `git clone`) sao cho có `D:\CLAUDE\video-factory`, `D:\CLAUDE\web-playbooks`, `D:\CLAUDE\script-factory`.
 
-    git clone <địa chỉ repo> D:\CLAUDE
-
-Không có ổ D thì tạo bằng `subst D: C:\thu-muc-nao-do`. Nếu `D:\CLAUDE` đã có sẵn, clone ra chỗ khác rồi chép các thư mục vào.
+Không có ổ D thì tạo bằng `subst D: C:\thu-muc-nao-do`. Nếu `D:\CLAUDE` đã có sẵn, giải nén ra chỗ khác rồi chép các thư mục vào.
 
 ## Cần có
 | Thứ | Để làm gì | Ghi chú |
