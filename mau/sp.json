@@ -1,0 +1,189 @@
+{
+ "pid": "1735636051366479647",
+ "ref": [
+  {
+   "anh": "runs/VI-DU/khao-sat/anh-listing.png",
+   "khung": [
+    0.0,
+    0.044,
+    0.25,
+    0.269
+   ]
+  },
+  {
+   "anh": "runs/VI-DU/khao-sat/anh-listing.png",
+   "khung": [
+    0.25,
+    0.044,
+    0.5,
+    0.269
+   ]
+  },
+  {
+   "anh": "runs/VI-DU/khao-sat/anh-listing.png",
+   "khung": [
+    0.0,
+    0.544,
+    0.25,
+    0.769
+   ]
+  }
+ ],
+ "tay": "adult Vietnamese woman hands",
+ "mota": "The product is hanging facial tissue packs: tall soft cream-yellow packs with a cute brown teddy bear holding a cup, the brand word Caipiao, a hanging loop on top, white embossed tissue pulled from the bottom, exactly like the reference; do not add any other readable text or price. Setting: a cosy Vietnamese living room with red Tet decorations and a wooden table, daylight.",
+ "canh": {
+  "A": [
+   "First-person view: two hands lifting a very tall stack of ten tissue packs from the wooden table, the stack filling the frame.",
+   "The hands raise the tall stack a little higher."
+  ],
+  "B": [
+   "First-person view: two hands opening a cardboard box full of the tissue packs standing side by side.",
+   "The hands fold the box flaps outward."
+  ],
+  "C": [
+   "Close-up: one hand pulling a white embossed tissue down out of a pack hanging on a wall hook.",
+   "The hand pulls the tissue down smoothly."
+  ],
+  "D": [
+   "Close-up: two hands stretching one wet white tissue over a glass of water.",
+   "The hands gently pull the wet tissue, it does not tear."
+  ],
+  "E": [
+   "Close-up: a hand wiping a small water spill on the wooden table with a folded tissue.",
+   "The hand wipes once and the water is absorbed."
+  ],
+  "F": [
+   "First-person view: two hands arranging several tissue packs in a row on the table.",
+   "The hands place one more pack in the row."
+  ]
+ },
+ "ghi_chu": "Kalodata hang 4. Hook win GN1 (chong giay cao), GN3 (mo thung). Listing: 10 bich, 2 lop, to 17x13 cm, bot tre, giay treo. KHONG noi gia, khong noi so to (bao bi ghi 1200, shop ghi 368).",
+ "video": {
+  "A": {
+   "cam_xuc": "[excited]",
+   "cau": [
+    [
+     "Trời ơi, cả chồng giấy cao muốn hơn cái đầu luôn.",
+     [
+      "CẢ CHỒNG GIẤY"
+     ],
+     "A"
+    ],
+    [
+     "Một thùng là mười bịch gấu lận.",
+     [
+      "THÙNG 10 BỊCH"
+     ],
+     "F"
+    ],
+    [
+     "Treo lên rồi cứ kéo ở dưới xài.",
+     [
+      "TREO LÊN, KÉO XÀI"
+     ],
+     "C"
+    ],
+    [
+     "Ướt nước kéo nhẹ vẫn còn nguyên nè.",
+     [
+      "THỬ VỚI NƯỚC"
+     ],
+     "D"
+    ],
+    [
+     "Nhà xài giấy hao thì bấm giỏ nha.",
+     [
+      "TỜ 17x13cm · 2 LỚP"
+     ],
+     "E"
+    ]
+   ],
+   "caption": "#TTSEcampus Thùng 10 bịch giấy treo gấu Caipiao, tờ 17x13cm 2 lớp #giayan #giaytreo #khangiay #dotet",
+   "nguon_hook": "win GN1"
+  },
+  "B": {
+   "cam_xuc": "[cheerfully]",
+   "cau": [
+    [
+     "Nhà ai mà cuộn giấy cứ lăn lóc trên bàn hoài thì coi nè.",
+     [
+      "GIẤY ĐỂ LĂN LÓC?"
+     ],
+     "E"
+    ],
+    [
+     "Đây là giấy treo gấu Caipiao nha.",
+     [
+      "GIẤY TREO CAIPIAO"
+     ],
+     "F"
+    ],
+    [
+     "Giấy hai lớp, có dập nổi, rút từ dưới lên rất là gọn.",
+     [
+      "2 LỚP DẬP NỔI"
+     ],
+     "C"
+    ],
+    [
+     "Mọi người coi lau nước đổ này nè.",
+     [
+      "LAU NƯỚC ĐỔ"
+     ],
+     "E"
+    ],
+    [
+     "Giỏ hàng em để góc trái, anh chị bấm vào xem nha.",
+     [
+      "TỜ 17x13cm"
+     ],
+     "A"
+    ]
+   ],
+   "caption": "#TTSEcampus Giấy treo tường tờ 17x13cm cho bàn ăn, nhà bếp #giayrut #giayancaipiao #nhabep #tet",
+   "nguon_hook": "khung Hub KS04"
+  },
+  "C": {
+   "cam_xuc": "[mischievously]",
+   "cau": [
+    [
+     "Khui cái thùng này ra mà hết hồn.",
+     [
+      "KHUI THÙNG NÈ"
+     ],
+     "B"
+    ],
+    [
+     "Bên trong xếp kín mấy bịch gấu.",
+     [
+      "XẾP KÍN GẤU"
+     ],
+     "F"
+    ],
+    [
+     "Móc lên tường là xong, khỏi cần hộp đựng.",
+     [
+      "CÓ QUAI TREO"
+     ],
+     "C"
+    ],
+    [
+     "Giấy làm từ bột tre, hai lớp.",
+     [
+      "BỘT TRE · 2 LỚP"
+     ],
+     "D"
+    ],
+    [
+     "Muốn trữ sẵn ăn Tết thì bấm giỏ nha.",
+     [
+      "TỜ 17x13cm"
+     ],
+     "A"
+    ]
+   ],
+   "caption": "#TTSEcampus Khui thùng giấy gấu 10 bịch, mỗi tờ 17x13cm #khuihang #giayantreotuong #dodunggiadinh #tet",
+   "nguon_hook": "win GN3"
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "cap_nhat": "2027-01-01",
+ "tai_khoan": [
+  {
+   "ho_so": "acc1",
+   "cong": 9333,
+   "ten": "tai-khoan-pro",
+   "goi": "pro",
+   "project": "https://flow.google.com/project/MA-DU-AN-CUA-BAN"
+  },
+  {
+   "ho_so": "acc2",
+   "cong": 9334,
+   "ten": "tai-khoan-thuong",
+   "goi": "free",
+   "project": ""
+  }
+ ]
+}

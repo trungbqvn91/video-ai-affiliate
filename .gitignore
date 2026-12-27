@@ -1,0 +1,36 @@
+# khoa, phien dang nhap, du lieu may
+_shared-keys.env
+*.env
+*.local.json
+**/secrets/
+tokens.json
+state.json
+paused.json
+caps.local.json
+config.json
+chrome-profile/
+cache/
+tai-khoan.json
+so-du.json
+ten_kenh.json
+hang_doi.json
+hang-doi-anh/
+# san pham chay ra
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.db
+*.db-*
+*.log
+*.xlsx
+__pycache__/
+.venv/
+video-factory/runs/*
+!video-factory/runs/nhan-ban-den-sao/
+!video-factory/runs/kenh1-0712/
+video-factory/runs/nhan-ban-den-sao/*
+!video-factory/runs/nhan-ban-den-sao/*.py
+video-factory/runs/kenh1-0712/*
+!video-factory/runs/kenh1-0712/bat_ai.py
